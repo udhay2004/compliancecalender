@@ -265,6 +265,8 @@ app.use("/api/invoices", invoicesRoutes);
 app.use("/api/pipeline", require("./routes/pipeline.routes"));
 app.use("/api/reports", require("./routes/reports.routes"));
 app.use("/api/leads", require("./routes/leads.routes"));
+// Ops Hub reads sign-ups and their due dates here, with OPS_HUB_EXPORT_KEY (off without it).
+app.use("/api/export", require("./routes/export.routes"));
 
 // Last: turns any unexpected error into a clear response (never a hang).
 app.use(errorHandler);
