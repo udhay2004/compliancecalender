@@ -49,6 +49,12 @@ deployed on Railway.
   storage, payments, WhatsApp, legal pages and backups.
 - Staff sign in with a password or an email code, plus required two-factor login.
 
+**Ops Hub** (`/api/export/signups`)
+- Ops Hub, the team's CRM and task system, reads everyone with a calendar (people who
+  generated one on the public page and client companies), with their filings, the next
+  due date of each and whether the team handles it. Read-only, protected by the
+  `OPS_HUB_EXPORT_KEY` setting (sent as `x-admin-key`); off when the setting is empty.
+
 **Automatic work (daily, 08:00 UTC by default)**
 - Reminders before each deadline (30, 7 and 1 days) and when a filing is
   overdue.
